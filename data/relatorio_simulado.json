@@ -1,0 +1,35 @@
+{
+  "paciente": "Paciente Simulado",
+  "ancestralidade": {
+    "europeia": "72%",
+    "africana": "18%",
+    "indigena": "10%"
+  },
+  "saude": [
+    {
+      "condicao": "Diabetes Tipo 2",
+      "risco": "Moderado",
+      "descricao": "Foram encontrados marcadores genéticos associados a maior predisposição para diabetes tipo 2."
+    },
+    {
+      "condicao": "Hipertensão",
+      "risco": "Baixo",
+      "descricao": "Poucos marcadores genéticos relacionados à hipertensão foram identificados."
+    },
+    {
+      "condicao": "Intolerância à Lactose",
+      "risco": "Alto",
+      "descricao": "O perfil genético indica maior chance de intolerância à lactose."
+    }
+  ],
+  "bem_estar": [
+    {
+      "tema": "Atividade Física",
+      "descricao": "O relatório sugere boa resposta genética a exercícios aeróbicos regulares."
+    },
+    {
+      "tema": "Cafeína",
+      "descricao": "O perfil genético indica metabolização lenta de cafeína."
+    }
+  ]
+}
